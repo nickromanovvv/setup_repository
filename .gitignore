@@ -1,0 +1,6 @@
+data/
+results/
+.vscode/
+__pycache__/
+*.pyc
+~$*.xlsx
